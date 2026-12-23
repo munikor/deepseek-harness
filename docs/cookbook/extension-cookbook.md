@@ -98,7 +98,7 @@ Change request review opens to plugins through the [forge extension API](../subs
 ```ts
 import type { Context } from '@deepseek-ai/cordis'
 import { brandString } from '@deepseek-ai/dsh-brand'
-import type { ForgeLensId } from '@deepseek-ai/dsh-experimental-client-ui-forge'
+import type { ForgeLensId } from '@deepseek-ai/dsh-client-ui-forge'
 
 export const name = 'exports-lens'
 export const inject = ['forgePanel']

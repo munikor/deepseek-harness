@@ -49,8 +49,8 @@ describe('gen-tool-catalog collectToolCatalog', () => {
         expect((schema.parameters as unknown as JsonSchema).type).toBe('object')
       }
     }
-    const worktree = catalog.find(entry => entry.pkg === '@deepseek-ai/dsh-experimental-tool-worktree')
-    expect(worktree?.sources.enter_worktree).toBe('packages/experimental/tool-worktree/src/index.ts')
+    const worktree = catalog.find(entry => entry.pkg === '@deepseek-ai/dsh-tool-worktree')
+    expect(worktree?.sources.enter_worktree).toBe('packages/worktree/tool/src/index.ts')
     const parameters = worktree?.schemas.find(schema => schema.name === 'enter_worktree')?.parameters
     expect(parameters).toHaveProperty('properties.name.type', 'string')
     expect(parameters?.required ?? []).not.toContain('name')

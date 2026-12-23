@@ -3,38 +3,38 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write docs/subsystems/forge.md
 /forges:
-  en: 37c9cbfb3141702b
-  zh: c5fcbb7f4fda1dbc
+  en: 4354e36b6caef16a
+  zh: 6a8ac785b467aaab
 /forges/providers-and-change-requests:
   en: ef1335232f8e2156
   zh: b19c42e7f8671b01
 /forges/status-polling:
-  en: 33640257c4f9197d
-  zh: b0f435bc3e03cfa4
+  en: 71b099e5b1b5d10f
+  zh: ecc882229e8bf8ee
 /forges/change-request-actions:
-  en: 6c7e967563568b7e
-  zh: 0f90846722d70812
+  en: 3b37f366fce30479
+  zh: 373b35cf2ce74908
 /forges/review-threads:
-  en: 6a4162560b1aa158
-  zh: 5349e9f25d08fd97
+  en: 4d23b5058c7f1c7f
+  zh: 459d2348710d27e6
 /forges/overview-and-viewed-marks:
-  en: fd5928603c9375b1
-  zh: e5e32a588a18abae
+  en: 5546488e1bf536c6
+  zh: 03936811433094ed
 /forges/viewer-lists-and-descriptions:
-  en: 6b705d8ca67a18af
-  zh: 20bb1605852295bd
+  en: 27fb40fcece19fe7
+  zh: 13289a4d858743ed
 /forges/activity-and-comments:
-  en: fdfee3180c86d028
-  zh: 8b092bb23594c7a7
+  en: 49cc5d656a3089b6
+  zh: 5a46a204adc2fc71
 /forges/session-bindings:
-  en: 74255d6005e1c9e8
-  zh: 252d0d552f1e26a1
+  en: 0c48eb9960bf2eb8
+  zh: 86a868ab8f95ae34
 /forges/panel:
-  en: 868be1e1e1948e56
-  zh: d542db365a248a99
+  en: 68e9ed3b7f32a1bd
+  zh: eebb43df82567f03
 /forges/panel/review-page:
-  en: 448638e48cdccd95
-  zh: cd522d20704e979c
+  en: 6a82d0085bb0f9f7
+  zh: af23acc78df72d8a
 /forges/extension-api:
-  en: 0691d26dfbfdfbbf
-  zh: a1d05fcc8ca9f2ce
+  en: 6a4f7c559b14b630
+  zh: 750e7b81586c6eef

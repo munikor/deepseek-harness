@@ -100,23 +100,14 @@ Promotion requires a named product role, documented public behavior and limitati
 | [`im-connector-qq`](im-connector-qq/README.md) | QQ platform of the IM connector: QR-code bot binding and credential checks | — |
 | [`client-ui-im-connector`](client-ui-im-connector/README.md) | IM bot page of the IM bundle: QR-code or credential creation, access and dispatcher editing, readiness checks | `ctx.imConnectorController` |
 | [`im-bundle`](im-bundle/README.md) | Explicitly installed Feishu/Lark and QQ IM automation layer with run-time bots | — |
-| [`tool-worktree`](tool-worktree/README.md) | Optional bundle and model tool for creating and entering worktrees | `ctx.tools` |
 | [`webworker-packer`](webworker-packer/README.md) | Builds the gzip-compressed VFS image consumed by the browser worker preview | library and CLI — no ctx key |
 | [`webworker-runtime`](webworker-runtime/README.md) | Runs the harness plugin tree inside a dedicated browser worker | library and worker entry — no ctx key |
-| [`worktree`](worktree/README.md) | Creates a named Git worktree and changes the calling Session directory | `ctx.worktrees` |
-| [`sandbox-policy-git`](sandbox-policy-git/README.md) | Grants a Session in a linked worktree write access to its repository's Git directory | — |
 | [`exec-host-local`](exec-host-local/README.md) | Contributes a managed local execution process | registers on `ctx.execHosts` |
 | [`exec-host-ssh-config`](exec-host-ssh-config/README.md) | Contributes concrete OpenSSH aliases through the SSH provider | registers on `ctx.execHosts` |
 | [`exec-host`](exec-host/README.md) | Runs tool-owned functions in a daemon on another machine, with calls back to host handlers | `ctx.execHosts` |
 | [`exec-host-ssh`](exec-host-ssh/README.md) | Reaches the execution host daemon over OpenSSH with strict host-key checking | registers on `ctx.execHosts` |
 | [`tool-exec-host`](tool-exec-host/README.md) | Lets the model switch the host that tool calls run on among registered execution hosts | `ctx.toolExecHosts` |
 | [`client-ui-exec-host`](client-ui-exec-host/README.md) | Optional bundle adding a New Session option that chooses the execution host and directory for tool calls | `ctx.execHostOption` |
-| [`forge`](forge/README.md) | Code host provider registry with shared change request polling | `ctx.forge` |
-| [`forge-github`](forge-github/README.md) | GitHub provider that reads pull requests through the host GitHub CLI | registers a provider on `ctx.forge` |
-| [`forge-gitlab`](forge-gitlab/README.md) | GitLab provider that reads and writes merge requests through the host GitLab CLI | registers a provider on `ctx.forge` |
-| [`forge-session`](forge-session/README.md) | Binds change requests to the Sessions that created, pushed, or tracked them | `ctx.forgeSession` |
-| [`client-ui-forge`](client-ui-forge/README.md) | GUI panel for a Session's Git checkout, worktrees, and bound pull requests | `ctx.forgePanel` |
-| [`forge-bundle`](forge-bundle/README.md) | Default-disabled pull request and worktree panel composition | — |
 
 -----
 

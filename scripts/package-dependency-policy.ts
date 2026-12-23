@@ -137,8 +137,8 @@ const PEER_REQUIRED_HOST_EXPORTS = {
   // `instanceof` checks need the translator's own class instance.
   '@deepseek-ai/dsh-experimental-translator': ['TranslationError'],
   // Stateless; a safe classification would turn the forge panel's forge and worktree peers into dependencies.
-  '@deepseek-ai/dsh-experimental-forge': ['changeRequestKey'],
-  '@deepseek-ai/dsh-experimental-worktree': ['generatedWorktreeName', 'CREATED_RECORD', 'createdWorktreeSchema'],
+  '@deepseek-ai/dsh-forge': ['changeRequestKey'],
+  '@deepseek-ai/dsh-worktree': ['generatedWorktreeName', 'CREATED_RECORD', 'createdWorktreeSchema'],
   // Stateless; the injected WebServer remains a peer. The adaptive directory picker's boot resolution hands only a
   // scalar address text to isLoopbackHost, a pure predicate; it shares no WebServer instance through it.
   '@deepseek-ai/dsh-host-webserver': ['isLoopbackHost', 'normalizeBindAddress'],

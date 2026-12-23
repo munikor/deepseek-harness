@@ -9,7 +9,7 @@ import type { EntryOptions } from '@deepseek-ai/cordis-plugin-loader'
 import { loadOverlayPatches } from '../packages/boot/app-boot/src/index.ts'
 import { readPluginMeta } from '../packages/boot/app-boot/src/package-meta.ts'
 import { bundlePatchPaths, composeEntries, initProfile, readProfileManifest } from '../packages/boot/app-boot/src/profile.ts'
-import { OPTIONAL_BUNDLES, PROFILE_TEMPLATES } from '../packages/util/official-bundles/src/bundles.ts'
+import { CONNECTOR_BUNDLES, OPTIONAL_BUNDLES, PROFILE_TEMPLATES } from '../packages/util/official-bundles/src/bundles.ts'
 import type { DshBundleManifest } from '../packages/util/package-manifest/src/types.ts'
 import { createPluginProfile } from '../apps/desktop/src/project-manager.ts'
 
@@ -140,20 +140,10 @@ describe('optional bundles', () => {
     }
   })
 
-  it('retains the standalone worktree bundle for explicit profiles', () => {
-    const name = '@deepseek-ai/dsh-experimental-tool-worktree'
-    expect(OPTIONAL_BUNDLES).toContain(name)
-    for (const template of Object.values(PROFILE_TEMPLATES)) expect(template.bundles).not.toContain(name)
-    const rows = composeEntries([...shipped, bundle(name).patches])
-    for (const moduleName of [name, '@deepseek-ai/dsh-experimental-worktree']) {
-      expect(composeEntries(shipped).some(row => row.name === moduleName)).toBe(false)
-      expect(rows.filter(row => row.name === moduleName && row.disabled !== true)).toHaveLength(1)
-    }
-  })
-
-  it('offers the forge panel and model worktree tool together over one worktree service', () => {
-    const name = '@deepseek-ai/dsh-experimental-forge-bundle'
-    expect(OPTIONAL_BUNDLES).toContain(name)
+  it('offers the git connector panel and model worktree tool together over one worktree service', () => {
+    const name = '@deepseek-ai/dsh-git'
+    expect(CONNECTOR_BUNDLES).toContain(name)
+    expect(OPTIONAL_BUNDLES).not.toContain(name)
     for (const template of Object.values(PROFILE_TEMPLATES)) expect(template.bundles).not.toContain(name)
     const rows = flattenRows(composeEntries([...shipped, bundle(name).patches]))
     for (const moduleName of [
@@ -174,7 +164,7 @@ describe('optional bundles', () => {
   it('keeps the existing tool and panel row overrides addressable in the unified bundle', () => {
     const config = { directory: '.agents/custom-worktrees' }
     const warnings: string[] = []
-    const composed = composeEntries([...shipped, bundle('@deepseek-ai/dsh-experimental-forge-bundle').patches, [
+    const composed = composeEntries([...shipped, bundle('@deepseek-ai/dsh-git').patches, [
       { id: 'worktree', config },
       { id: 'tool-worktree', disabled: true },
       { id: 'forge-panel', disabled: true },

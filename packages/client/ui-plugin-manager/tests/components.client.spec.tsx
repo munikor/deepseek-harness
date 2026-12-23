@@ -878,7 +878,7 @@ describe('PluginManagerPage', () => {
           '@deepseek-ai/dsh-sdk-preset',
           '@deepseek-ai/dsh-acp-app',
           '@deepseek-ai/dsh-sdk-minimal',
-          '@deepseek-ai/dsh-experimental-tool-worktree',
+          '@deepseek-ai/dsh-tool-worktree',
         ].map(name => pkg({ name })),
         pkg({ name: '@acme/dsh-base', readOnlyReason: 'management-required' }),
         pkg({ name: 'dsh-better-sidebar' }),
@@ -994,7 +994,7 @@ describe('PluginManagerPage', () => {
 
   it.each([false, true])('shows an empty list for hidden bundles with errors and installed=%s', (installed) => {
     renderTab({
-      packages: ['@deepseek-ai/dsh-base', '@deepseek-ai/dsh-web-app', '@deepseek-ai/dsh-experimental-tool-worktree'].map(name => pkg({
+      packages: ['@deepseek-ai/dsh-base', '@deepseek-ai/dsh-web-app', '@deepseek-ai/dsh-tool-worktree'].map(name => pkg({
         name, installed, error: { code: 'operation-error', diagnostic: 'Unreadable bundle' },
       })),
     })
@@ -1477,7 +1477,7 @@ describe('PluginManagerPage', () => {
           pkg({ name: '@deepseek-ai/dsh-experimental-voice-input-bundle', installed: false, optional: true, removable: false, enabled: false }),
           pkg({ name: '@deepseek-ai/dsh-subagent-claude-code', official: true, availability: 'missing', installed: false, enabled: false }),
           pkg({ name: '@deepseek-ai/dsh-subagent-codex', official: true, enabled: false }),
-          pkg({ name: '@deepseek-ai/dsh-experimental-tool-worktree', official: true, enabled: false }),
+          pkg({ name: '@deepseek-ai/dsh-tool-worktree', official: true, enabled: false }),
           pkg({ name: '@deepseek-ai/dsh-experimental-session-search', installed: false, optional: true, enabled: false, listedByDefault: false }),
           pkg({ name: '@deepseek-ai/dsh-experimental-ralph-bundle', installed: false, optional: true, enabled: false, listedByDefault: false }),
           pkg({ name: '@acme/new-official', official: true }),
@@ -1528,8 +1528,8 @@ describe('PluginManagerPage', () => {
     })
 
     it.each([false, true])('shows one forge card and hides the standalone worktree card when enabled is %s', (enabled) => {
-      const forge = '@deepseek-ai/dsh-experimental-forge-bundle'
-      const worktree = '@deepseek-ai/dsh-experimental-tool-worktree'
+      const forge = '@deepseek-ai/dsh-git'
+      const worktree = '@deepseek-ai/dsh-tool-worktree'
       renderTab({ packages: [
         pkg({ name: forge, official: true, enabled }),
         pkg({ name: worktree, official: true, enabled }),

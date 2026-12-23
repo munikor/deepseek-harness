@@ -67,11 +67,11 @@ describe('shareableViewerCatalog', () => {
 
   it('reads the plugin package locale titles', () => {
     const groups = shareableViewerCatalog(registryOf(
-      '@deepseek-ai/dsh-experimental-client-ui-forge', 'forgePanel/follow',
+      '@deepseek-ai/dsh-client-ui-forge', 'forgePanel/follow',
     ), byNamespace, readPluginMetadata)
     expect(groups[0]).toMatchObject({
       plugin: 'forgePanel',
-      package: '@deepseek-ai/dsh-experimental-client-ui-forge',
+      package: '@deepseek-ai/dsh-client-ui-forge',
       titles: { zh: '变更请求面板', en: 'Change request panel' },
     })
   })
@@ -290,7 +290,7 @@ describe('packageRoot', () => {
   })
 
   it('uses the resolver search paths when none are supplied', () => {
-    expect(packageRoot('@deepseek-ai/dsh-experimental-client-ui-forge'))
+    expect(packageRoot('@deepseek-ai/dsh-client-ui-forge'))
       .toMatch(/dsh-experimental-client-ui-forge$/u)
     expect(packageRoot('fs')).toBeUndefined()
   })

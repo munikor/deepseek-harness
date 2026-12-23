@@ -33,7 +33,7 @@ import WorkingDirectory from '@deepseek-ai/dsh-working-directory'
 import LocalSandbox from '@deepseek-ai/dsh-sandbox-local'
 import SandboxPolicy from '@deepseek-ai/dsh-sandbox-policy'
 import LocalSubprocess from '@deepseek-ai/dsh-subprocess-local'
-import WorktreeService from '@deepseek-ai/dsh-experimental-worktree'
+import WorktreeService from '@deepseek-ai/dsh-worktree'
 
 let context: Context | undefined
 let directory: string | undefined

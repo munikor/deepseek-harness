@@ -2722,33 +2722,33 @@
   "packages/experimental/client-ui-exec-host/src/client/ExecHostOption.tsx": {
     "3dee2d2134f9671e0112195f81a274ec91e46e19274fa83a6e4df499eed1ffa2": 1
   },
-  "packages/experimental/client-ui-forge/src/client/changes-service.ts": {
+  "packages/client/ui-forge/src/client/changes-service.ts": {
     "2e264fdcadeb8f6e92ad31cd96708fe309a4e2dae63d307307a9ccc1d1f6dd7e": 1,
     "bd13d84f224018d5e62f052a2847f0620c02080ef0abca4b5f32e56ba53b664c": 1
   },
-  "packages/experimental/client-ui-forge/src/client/changes-store.ts": {
+  "packages/client/ui-forge/src/client/changes-store.ts": {
     "762aa6b82a079d0fa3691fe7fda91506f5a40c4815e0ee79b0e3c8c803d8fdb3": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ChangesTab.tsx": {
+  "packages/client/ui-forge/src/client/ChangesTab.tsx": {
     "83f0390a720350950df801349d369f57b09b063dee2ecf7d8c38ddad64cfaff1": 1
   },
-  "packages/experimental/client-ui-forge/src/client/mount.ts": {
+  "packages/client/ui-forge/src/client/mount.ts": {
     "04d737aca9d9a4fbf64444613bb9b8818c20985cf15da7e4daedfeb54bf00467": 1,
     "3a3c23fed6ad1ad5f7688a46388ca3220e7df54c63091049905335468af74b72": 2,
     "42aa7702e78aeeeaefafc0fc193aeccdfd9053210eb52273f23a52b1821e6dba": 1,
     "fd8afb056d356bf85a65cb3f69e50ae856bbb739ed31202e0a003fdd5bf005f3": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review-page/review-mount.ts": {
+  "packages/client/ui-forge/src/client/review-page/review-mount.ts": {
     "3a3c23fed6ad1ad5f7688a46388ca3220e7df54c63091049905335468af74b72": 2,
     "612c4ce4b4f7e11a0e99ffbd4c5526c9a04ef8a22894772da448605f0e8a5575": 5,
     "ac0f70fb71e1f155ca5330a91b0d9b877b2e4783aaa25e955309cd6ca62e966f": 1
   },
-  "packages/experimental/client-ui-forge/src/git.ts": {
+  "packages/client/ui-forge/src/git.ts": {
     "8d3623c6fccf9e3a1c2e2e75f7552de9af168bab71d4d6ad07f5a0024cfd9502": 1,
     "d1529ef9d49ad2b59f2488c7f02a32b6a9ee78cc972232bf4e3ba9305ab210e4": 1,
     "d371770a3ddbce37f50b96975bb7860bcfca42aaa9b19b7f78981b800bef3e6e": 1
   },
-  "packages/experimental/client-ui-forge/src/index.ts": {
+  "packages/client/ui-forge/src/index.ts": {
     "0c6f97cb9c7cce17c1aa6a15fd74f7bc59fdb6ea9651ecf62e45be9bca4fb03f": 1,
     "19927ccbf6c4b5deb372a1b8e4afb6b7f42cf5ebfafd666482246ced54f1729c": 1,
     "2866f5bb48d9ee4d7c7965504021c55fefe75e9cadea5c04e31553a5c19bc2fb": 1,
@@ -2766,14 +2766,14 @@
     "e94585ea205a295d5a8085ae75b2ca16b8e6f9ae8e3528a8842873f1962f4aac": 1,
     "fdcbd1b5f177c4034d1e6be08cb2ce3cc64ce70925ae486bb6c7a59ede36f29c": 1
   },
-  "packages/experimental/client-ui-forge/src/lenses.ts": {
+  "packages/client/ui-forge/src/lenses.ts": {
     "0c753ba567a2bdeed6dc547e813fba18e2f6f1445dafc123997a1cb3efb175f3": 1,
     "26b5fcca3b50550882f168b02fcf790d0c2b474f417d3098a9383128d72b9eb5": 1,
     "43dee20be2619f4b01d4e039e1c8de1bc9ffd081daaabee0501c1a95d555fbd5": 1,
     "6d4c405091aa5ec1ba2a6e25846449dbf588272539d6f6fa7acef0d82423cb27": 1,
     "c8f410d743ebf856c4f921c35a482f8726aa12b09a136cd6c48b988ad890255d": 1
   },
-  "packages/experimental/client-ui-forge/src/local-diff.ts": {
+  "packages/client/ui-forge/src/local-diff.ts": {
     "0955c2c4cb0e66c8d4f02ef4bcd6f031fa6b1c6521acdacc2f7117eb9081599f": 1,
     "0f96f8e75aa19e98f38f1ba9a3fc10cb2ad86037692e7ff6d0cf000812268385": 1,
     "6769e4a31cee976a3a8c767f14696a9ae07f24ad007f451b2d3be7a5fc998a39": 1,
@@ -2785,20 +2785,20 @@
     "dbbc0bcd73c468473032e25fde99f3352e18f9c1291b13216b39aacee41b1fd7": 1,
     "f4d4db36172e1a9feb38729b77bfca0f082c1414f637753386687ab6c3e30d00": 1
   },
-  "packages/experimental/client-ui-forge/src/local-write.ts": {
+  "packages/client/ui-forge/src/local-write.ts": {
     "4996b47c4fa0bc43432adc383276e7b429fb54f80569aeb6d366a85b4a3921eb": 1,
     "4df57622550fa87246ddd72ece788bfb1953d2e0e9969323c307aba70da1d76f": 1,
     "5275a7e0fecec2c0795a8e07593560d75a4f0493d7bfc5859f2c8e0d1a96c4bc": 1,
     "a978f2661a12c88073ca7443cef3b855d3755ba32aac155a418f6c2eb04a55f9": 1,
     "efebcb0d71e3bb248308b02eb1df9c91c1435e5d4f98309aeca9931c8d5e9d77": 1
   },
-  "packages/experimental/client-ui-forge/src/parse.ts": {
+  "packages/client/ui-forge/src/parse.ts": {
     "72a658a0b13d2132c1d1de4bc6310729676a511c78abe2cd7f2c0d6152e0bf95": 1
   },
-  "packages/experimental/client-ui-forge/src/viewer-lists.ts": {
+  "packages/client/ui-forge/src/viewer-lists.ts": {
     "c4a27e1dba1d59b1abcb240a03894be762b8c233d4d7884c040fcc11ba9dd084": 1
   },
-  "packages/experimental/client-ui-forge/src/worktree.ts": {
+  "packages/client/ui-forge/src/worktree.ts": {
     "8815c49c46059d5ebf9f6b7d64b79697f1448564868efa3a8febb1b1039a72d2": 1,
     "97af6b59c3423ae46e9158223673444315863d78f8a29e7be6a98aed3af7f6ab": 1,
     "9d1116c709bd0e5e32af1ae809ec4be7f834581984bff29e5d761603696cdd83": 1,
@@ -3095,29 +3095,29 @@
     "d8296c2a2fe9a34d057a4b0ef5e79377f182ea7e187d7a12c5b02e703dea843b": 1,
     "df335f707be30f9333ecc111c09f29e2f56a46cade55a453d8268124ef49b48e": 1
   },
-  "packages/experimental/forge-github/src/compare.ts": {
+  "packages/forge/github/src/compare.ts": {
     "9592c96b44fa701ab5eb583321f8594a2948029c2e67b98582a64f7c4cf6fbf4": 1
   },
-  "packages/experimental/forge-github/src/gh.ts": {
+  "packages/forge/github/src/gh.ts": {
     "4a1ca28c98e52694c05920449f4eaf7384b33453a3d0ea3df88999524d624f01": 1,
     "5b105ad391e47270b86019df10d3109e65b7b4c2ad521c0ab75eba5b20b4ce69": 1,
     "77dc264a60bbd067511acd75c24565323af7dfaf0ca165de56e8c3a6db170ead": 1
   },
-  "packages/experimental/forge-github/src/graphql.ts": {
+  "packages/forge/github/src/graphql.ts": {
     "30e7430f27d1e0430ac0d6a446bf46e40da58bf341f85643077a224162143cad": 1,
     "da8f009e26bebfbb13fc769217746cc04ceca3a5e0c0858a43b9d49856092e42": 1
   },
-  "packages/experimental/forge-github/src/index.ts": {
+  "packages/forge/github/src/index.ts": {
     "46d2068ce11842bf007170134bc4057b298e0085ac448bc0fedf0eaab55da341": 1,
     "571a64f3d7057aaa915696dbceadfda86cb906a74f2455ad6ffe66161036ded4": 1,
     "7d9222a50aaf93b896f18f682376e725910d5c3c272fb1d130a0046f9d70622e": 1,
     "d5b0b961af72356cc6cb2cf39441d7e0c281c4f1360089aa06a8b8dce379d429": 1
   },
-  "packages/experimental/forge-github/src/overview.ts": {
+  "packages/forge/github/src/overview.ts": {
     "768ddf51732106996ad2ba12e41f946b10e1928cea8da103b2421830a0290182": 1,
     "e64ee0e18e2ee9c4341439902e6d3ea08bd6b091e532eda043b0f8abbb81e686": 1
   },
-  "packages/experimental/forge-github/src/provider.ts": {
+  "packages/forge/github/src/provider.ts": {
     "552517c5b4e5c5f6e508ad1db9965a3c7897c0a4ec0e83faddcf6b904bfec099": 1,
     "7653095000893040d08f5d2d460284fec06aa508259ec0be51198f2126e551d6": 1,
     "768ddf51732106996ad2ba12e41f946b10e1928cea8da103b2421830a0290182": 2,
@@ -3127,28 +3127,28 @@
     "d5e38620ee47b0d04c293dc976ac87b709d4c9ee36c57d33eeffa430847e23da": 1,
     "e64ee0e18e2ee9c4341439902e6d3ea08bd6b091e532eda043b0f8abbb81e686": 2
   },
-  "packages/experimental/forge-github/src/review.ts": {
+  "packages/forge/github/src/review.ts": {
     "d1c0979e81447685a3aab698f9c7be89bcf9e244b28a6a684a636ee8107506d2": 1
   },
-  "packages/experimental/forge-github/src/urls.ts": {
+  "packages/forge/github/src/urls.ts": {
     "6a5efbc7a1a64f39db74e980e54e32697ea9fd604da476b19d7983e07a511abf": 1,
     "740e9ee4151a27e8e591774f1c726787cd64d5714605c5685d5aa4125affa3d6": 1
   },
-  "packages/experimental/forge-github/src/viewed.ts": {
+  "packages/forge/github/src/viewed.ts": {
     "768ddf51732106996ad2ba12e41f946b10e1928cea8da103b2421830a0290182": 1,
     "e64ee0e18e2ee9c4341439902e6d3ea08bd6b091e532eda043b0f8abbb81e686": 1
   },
-  "packages/experimental/forge-gitlab/src/glab.ts": {
+  "packages/forge/gitlab/src/glab.ts": {
     "1faa98e12d88ab2a5aae32b20225e044dc1ac48635da87ce0ae204cd6e1c74ca": 1,
     "2723aa6c2c4a7427bd0ac3f7bb72461bfb8fb0837500aadd7f91a9366c39d3ce": 1,
     "fb4666eb4034c1c29cc68930f554ad8e04d8df58bbd25180936fa8ac598a3580": 1
   },
-  "packages/experimental/forge-gitlab/src/index.ts": {
+  "packages/forge/gitlab/src/index.ts": {
     "449b7eaf43660da8e9c7b8430b13d5b478aba4af0413d8978a98ab0ebd8cca10": 1,
     "a46ca21c8ac3ea0ba9af42c3f190254103d5e2f55b92d9ddab05b8ea5662ca6b": 1,
     "c4fe2972ad5253943f43fff8b0d30d2abd31a5b5d06648b393195d9652009dec": 1
   },
-  "packages/experimental/forge-gitlab/src/provider.ts": {
+  "packages/forge/gitlab/src/provider.ts": {
     "47a2f85f28502761553862f5c8a3762216277fbd4292f29bde616bc878b01992": 1,
     "645fa9ffe240559f1fd545d799065fe705db36eb1567020cf46bfd34ba653ee9": 1,
     "7653095000893040d08f5d2d460284fec06aa508259ec0be51198f2126e551d6": 1,
@@ -3158,11 +3158,11 @@
     "c8468cf164b5d5a291c66c43c7f5e13497eba3a81cc804ad8ce2728b23f9372e": 1,
     "e015f7738ccf68385a46f66f588632e466a6416e0941eb1a3fc7f73fac3e8387": 1
   },
-  "packages/experimental/forge-gitlab/src/urls.ts": {
+  "packages/forge/gitlab/src/urls.ts": {
     "3b820707a77db0d4c2cd439a3104cd875b45783ecd9d529fcecc208510363e7e": 1,
     "941e656fdb429c5621f4abb03ceb86ea17614b37f0dd02024cd78d9962702208": 1
   },
-  "packages/experimental/forge-session/src/commands.ts": {
+  "packages/forge/session/src/commands.ts": {
     "317d02fca8a4b72c65e5be9190c12d675292e834ae186766f470d6c567a72c39": 1,
     "465e03f9020d01e926d9163b2f0bd8bb199773c76d036aae02ee9d5fb14cbd44": 1,
     "6a1423fac82dde09b90942f735be63ceb5e6860fedd95180841aa9d3c6a80620": 1,
@@ -3173,21 +3173,21 @@
     "f47c308949c2156fd32a2b1f7013316d50796ec8eb55ed20d7651cc3bc0ee559": 1,
     "fbca4f3ca4f45fc629d3262f2dcc82f672e9984dd7fb15c45082918840583457": 1
   },
-  "packages/experimental/forge-session/src/index.ts": {
+  "packages/forge/session/src/index.ts": {
     "08c8e9fb51b15e84efa8d8b6d401978d985e0a1e8c6d11963e7c2c479c73647e": 1,
     "199f0aad7435f402701f023af71ec605d7dd0cab06860bcffde505948c1f5e3b": 1,
     "2a73f43599b66fee8405c8c777b244cc992b27bf4641afeec9b682e46fdc97ec": 1,
     "79a6843590c7b1018fa7e299825e02e1525bec25c92f838ec130617e3c9c6d8a": 1,
     "94e91794535e52aec1021e06c74c9a84b5c3db82cfc0ea074a2775ee13fb8055": 1
   },
-  "packages/experimental/forge-session/src/reference-lookup.ts": {
+  "packages/forge/session/src/reference-lookup.ts": {
     "77ee5265f281d799aa66ed2d1df83e1ef7af0ab3d4fb91683eaa702c0bea8b99": 1,
     "8cd5988d8abc9266b7f74c056fed44410b9dea27fc8ed7e28e138cef71079936": 1
   },
-  "packages/experimental/forge-session/src/references.ts": {
+  "packages/forge/session/src/references.ts": {
     "c9218e120c8cf0449ee7367023e10554207bbb6c54e91cb0cba6dde295fc2abf": 1
   },
-  "packages/experimental/forge/src/index.ts": {
+  "packages/forge/registry/src/index.ts": {
     "0780200894d606595954a5e77455565078b7bfbad767b1b9d21d41c069e4cd26": 1,
     "086df8836fd39d52cf879f68968dfc68103c7c9a1cb3e4bb9a18bde8a0492b8e": 1,
     "43b5736de7dc13f3a82880f36ab28b13649c9f22b9d05da04744bd7949b1a3b9": 1,
@@ -4340,11 +4340,11 @@
     "6ec44bc6cfb86c8363eae705d87d6233e079aec8050e7ff328a827d40db6957e": 1,
     "a151e6e40e61d1c52bc8c2a2baba2a61a6afd6c9647f17eabee86bba5ed42de0": 1
   },
-  "packages/experimental/worktree/src/archive.ts": {
+  "packages/worktree/worktree/src/archive.ts": {
     "363c85280070fc8b029cea85cf924be7dafc62e9a5ed51df0b670d37618a2760": 1,
     "e0bc97da371fadb59e19eb20bce07ba51d61b02216ddc7e73dba965d7559f96a": 1
   },
-  "packages/experimental/worktree/src/index.ts": {
+  "packages/worktree/worktree/src/index.ts": {
     "443fbd3be5a72ab9fc19b15c21c01c7ff25fa362b33f607091abe0745aa8f49b": 1,
     "9f27953a7d9edadb5b511c06c14c0701bed155326b10e3bbddc7e026796c1d32": 1,
     "ca4b559e089b3db6c64d5223f4a7a966cbdb5c9d67c748ce4ec0ba691af01d67": 1,

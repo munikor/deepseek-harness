@@ -10,11 +10,11 @@ import { launchWebScaffold, watchConsole } from './scaffold.ts'
 import { newEnglishPage, saveFailureShot } from './support.ts'
 
 const OVERLAY = fileURLToPath(new URL('./client-isolation.overlay.yml', import.meta.url))
-const FORGE = new URL('../../../packages/experimental/forge-bundle/', import.meta.url)
+const FORGE = new URL('../../../packages/connector/git/', import.meta.url)
 const FIXTURE = fileURLToPath(new URL('./fixtures/plugins/fixture-live-client', import.meta.url))
 const LIVE = '@fixture/live-client'
 const SCHEDULE = '@deepseek-ai/dsh-client-ui-schedule'
-const FORGE_UI = '@deepseek-ai/dsh-experimental-client-ui-forge'
+const FORGE_UI = '@deepseek-ai/dsh-client-ui-forge'
 const SIDEBAR = '@deepseek-ai/dsh-client-ui-sidebar'
 
 it('keeps each opted-in package in its own iframe across rebuilds until the package is removed', async () => {

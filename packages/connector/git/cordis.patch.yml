@@ -1,0 +1,15 @@
+- insert:
+    - id: worktree
+      name: '@deepseek-ai/dsh-worktree'
+    - id: tool-worktree
+      name: '@deepseek-ai/dsh-tool-worktree'
+    - id: forge
+      name: '@deepseek-ai/dsh-forge'
+    - id: forge-github
+      name: '@deepseek-ai/dsh-forge-github'
+    - id: forge-gitlab
+      name: '@deepseek-ai/dsh-forge-gitlab'
+    - id: forge-session
+      name: '@deepseek-ai/dsh-forge-session'
+    - id: forge-panel
+      name: '@deepseek-ai/dsh-client-ui-forge'

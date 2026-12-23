@@ -82,7 +82,7 @@
       ".sessionRow:has(.pinnedAction) .pinIndicator": 1
     }
   },
-  "packages/experimental/client-ui-forge/src/client/ChangedFiles.module.css": {
+  "packages/client/ui-forge/src/client/ChangedFiles.module.css": {
     "unkeyed-costly-subject": {
       ".viewed > :not(.chevron):not(.name):not(.threads)": 1
     }

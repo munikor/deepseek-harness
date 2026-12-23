@@ -35,7 +35,7 @@ import LocalSubprocessRuntime from '@deepseek-ai/dsh-subprocess-local'
 import LocalFileSystem from '@deepseek-ai/dsh-fs-local'
 import WorkingDirectory from '@deepseek-ai/dsh-working-directory'
 import * as ToolSessionControl from '@deepseek-ai/dsh-tool-session-control'
-import * as ToolWorktree from '@deepseek-ai/dsh-experimental-tool-worktree'
+import * as ToolWorktree from '@deepseek-ai/dsh-tool-worktree'
 import { AttachmentStore } from '@deepseek-ai/dsh-attachment'
 import type { ImageAttachmentLimits, ImageAttachmentRef, SaveImageAttachment, StoredImageAttachment } from '@deepseek-ai/dsh-attachment'
 import UserQuestionService from '@deepseek-ai/dsh-user-questions'
@@ -773,9 +773,9 @@ const TOOL_PACKAGES: ToolPackage[] = [
       'todo_write is session-owned state; UIs render the latest todo/write event as a checklist. `allowParallelInProgress` is required with no default, so the catalog states its choice: `true`, whose description invites several `in_progress` items. A deployment choosing `false` receives the same tool with a description asking for exactly one active task.',
   },
   {
-    pkg: '@deepseek-ai/dsh-experimental-tool-worktree',
+    pkg: '@deepseek-ai/dsh-tool-worktree',
     dir: 'tool-worktree',
-    source: 'packages/experimental/tool-worktree/src/index.ts',
+    source: 'packages/worktree/tool/src/index.ts',
     requires: ['ctx.tools', 'ctx.worktrees', 'a calling Agent'],
     writes: ['tool/call', 'Git branch and checkout', 'workspace-root/change', 'tool/result'],
     async mount(ctx) {

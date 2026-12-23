@@ -3890,7 +3890,7 @@ export const CLIENT_SLOT_API: readonly ClientSlotEntry[] = [
     occupants: [],
     replaceRisk: 'none',
     example: 'return {\n  inject: [\'slots\'],\n  apply(ctx) {\n    ctx.slots.inject(\'forge.change-request.card.actions\', () => ctx.slots.register(\n      { name: \'forge.change-request.card.actions\', id: \'my-entry\', order: 100, label: \'My entry\' },\n      () => React.createElement(\'div\', null, \'hello\'),\n    ))\n  },\n}',
-    source: 'packages/experimental/client-ui-forge/src/client/slots.ts:92',
+    source: 'packages/client/ui-forge/src/client/slots.ts:92',
   },
   {
     key: 'forge.changes.file.menu',
@@ -3958,7 +3958,7 @@ export const CLIENT_SLOT_API: readonly ClientSlotEntry[] = [
     occupants: [],
     replaceRisk: 'none',
     example: 'return {\n  inject: [\'slots\'],\n  apply(ctx) {\n    ctx.slots.inject(\'forge.changes.file.menu\', () => ctx.slots.register(\n      { name: \'forge.changes.file.menu\', id: \'my-entry\', order: 100, label: \'My entry\' },\n      () => React.createElement(\'div\', null, \'hello\'),\n    ))\n  },\n}',
-    source: 'packages/experimental/client-ui-forge/src/client/slots.ts:86',
+    source: 'packages/client/ui-forge/src/client/slots.ts:86',
   },
   {
     key: 'forge.changes.toolbar',
@@ -4025,7 +4025,7 @@ export const CLIENT_SLOT_API: readonly ClientSlotEntry[] = [
     occupants: [],
     replaceRisk: 'none',
     example: 'return {\n  inject: [\'slots\'],\n  apply(ctx) {\n    ctx.slots.inject(\'forge.changes.toolbar\', () => ctx.slots.register(\n      { name: \'forge.changes.toolbar\', id: \'my-entry\', order: 100, label: \'My entry\' },\n      () => React.createElement(\'div\', null, \'hello\'),\n    ))\n  },\n}',
-    source: 'packages/experimental/client-ui-forge/src/client/slots.ts:84',
+    source: 'packages/client/ui-forge/src/client/slots.ts:84',
   },
   {
     key: 'forge.diff.comment.actions',
@@ -4092,7 +4092,7 @@ export const CLIENT_SLOT_API: readonly ClientSlotEntry[] = [
     occupants: [],
     replaceRisk: 'none',
     example: 'return {\n  inject: [\'slots\'],\n  apply(ctx) {\n    ctx.slots.inject(\'forge.diff.comment.actions\', () => ctx.slots.register(\n      { name: \'forge.diff.comment.actions\', id: \'my-entry\', order: 100, label: \'My entry\' },\n      () => React.createElement(\'div\', null, \'hello\'),\n    ))\n  },\n}',
-    source: 'packages/experimental/client-ui-forge/src/client/slots.ts:90',
+    source: 'packages/client/ui-forge/src/client/slots.ts:90',
   },
   {
     key: 'forge.diff.line.annotation',
@@ -4148,7 +4148,7 @@ export const CLIENT_SLOT_API: readonly ClientSlotEntry[] = [
     occupants: [],
     replaceRisk: 'none',
     example: 'return {\n  inject: [\'slots\'],\n  apply(ctx) {\n    ctx.slots.inject(\'forge.diff.line.annotation\', () => ctx.slots.register(\n      { name: \'forge.diff.line.annotation\', key: \'<one key the owner dispatches>\' },\n      () => React.createElement(\'div\', null, \'hello\'),\n    ))\n  },\n}',
-    source: 'packages/experimental/client-ui-forge/src/client/slots.ts:88',
+    source: 'packages/client/ui-forge/src/client/slots.ts:88',
   },
   {
     key: 'forge.review.conversation',
@@ -4198,7 +4198,7 @@ export const CLIENT_SLOT_API: readonly ClientSlotEntry[] = [
     ],
     replaceRisk: 'shadows-shipped-ui',
     example: 'return {\n  inject: [\'slots\'],\n  apply(ctx) {\n    ctx.slots.inject(\'forge.review.conversation\', () => ctx.slots.register(\n      { name: \'forge.review.conversation\' },\n      () => React.createElement(\'div\', null, \'hello\'),\n    ))\n  },\n}',
-    source: 'packages/experimental/client-ui-forge/src/client/slots.ts:82',
+    source: 'packages/client/ui-forge/src/client/slots.ts:82',
   },
   {
     key: 'main',

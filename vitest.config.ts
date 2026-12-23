@@ -139,13 +139,13 @@ const windowsRunnerCoverageExclusions = process.platform === 'win32'
       // The GitHub CLI runner's suite stands in for `gh` with POSIX shell
       // scripts and skips on Windows: the Linux and macOS lanes hold its
       // per-file 100%, while the provider suite pins its callers everywhere.
-      'packages/experimental/forge-github/src/gh.ts',
+      'packages/forge/github/src/gh.ts',
       // The GitLab CLI runner's suite does the same with a POSIX `glab` stand-in.
-      'packages/experimental/forge-gitlab/src/glab.ts',
+      'packages/forge/gitlab/src/glab.ts',
       // The panel's Git failure and environment cases stand in for `git` with
       // POSIX shell scripts and skip on Windows: the Linux and macOS lanes hold
       // its per-file 100%, while its real-Git cases run everywhere.
-      'packages/experimental/client-ui-forge/src/git.ts',
+      'packages/client/ui-forge/src/git.ts',
     ]
   : []
 
@@ -453,7 +453,7 @@ export default defineConfig({
         'packages/api/remote-access/src/client/index.ts',
         // The forge panel entry imports its generated Remote contribution, which exists only in lib;
         // forge-panel.e2e.ts exercises the built entry, while source tests cover mountForgePanel.
-        'packages/experimental/client-ui-forge/src/client/index.ts',
+        'packages/client/ui-forge/src/client/index.ts',
         // The Office preview entry imports its generated Remote contribution, which exists only in lib;
         // the built Desktop Client loads it, while source tests cover mountOfficePreview.
         'packages/experimental/client-ui-office-frame-forwarding/src/client/index.ts',

@@ -6,7 +6,7 @@ describe('bundleTitleMap', () => {
     const bundles: BundleTitleBundle[] = [
       { name: '@deepseek-ai/dsh-base', meta: { title: 'DSH' }, rows: [{ moduleName: '@fixture/base-component' }] },
       { name: '@fixture/forge-bundle', meta: { title: { zh: '变更请求与工作树', en: 'Change requests' } },
-        rows: [{ moduleName: '@deepseek-ai/dsh-experimental-client-ui-forge' }] },
+        rows: [{ moduleName: '@deepseek-ai/dsh-client-ui-forge' }] },
     ]
     const titles = bundleTitleMap(bundles)
     expect(titles.get('@fixture/base-component')).toEqual({
@@ -14,7 +14,7 @@ describe('bundleTitleMap', () => {
       core: true,
       titles: { en: 'DSH' },
     })
-    expect(titles.get('@deepseek-ai/dsh-experimental-client-ui-forge')).toEqual({
+    expect(titles.get('@deepseek-ai/dsh-client-ui-forge')).toEqual({
       name: '@fixture/forge-bundle',
       core: false,
       titles: { zh: '变更请求与工作树', en: 'Change requests' },

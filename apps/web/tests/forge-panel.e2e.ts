@@ -6,7 +6,7 @@ import { homedir, tmpdir } from 'node:os'
 import { basename, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { promisify } from 'node:util'
-import type {} from '@deepseek-ai/dsh-experimental-forge-session'
+import type {} from '@deepseek-ai/dsh-forge-session'
 import { type SessionEvent } from '@deepseek-ai/dsh-session'
 import { pluginRecordOf } from '@deepseek-ai/dsh-session-store'
 import type { SessionId } from '@deepseek-ai/dsh-session/types'
@@ -29,7 +29,7 @@ declare global {
   }
 }
 
-const BUNDLE = fileURLToPath(new URL('../../../packages/experimental/forge-bundle', import.meta.url))
+const BUNDLE = fileURLToPath(new URL('../../../packages/connector/git', import.meta.url))
 /** A plugin that uses the forge extension API: a Host lens, line annotations, and every forge slot. */
 const EXTENSION = fileURLToPath(new URL('./fixtures/plugins/fixture-forge-extension', import.meta.url))
 const FIXTURE = fileURLToPath(new URL('../../../snapshots/web/lifecycle-chrome/session.v4.jsonl', import.meta.url))

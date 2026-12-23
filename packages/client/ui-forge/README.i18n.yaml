@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-forge/README.md
+/:
+  en: 27cf01b13f177106
+  zh: c4b56ad7dfe7b1c7
+/deepseek-ai-dsh-client-ui-forge:
+  en: ecc003e41dfe858c
+  zh: 483eede814c97702
+/deepseek-ai-dsh-client-ui-forge/summary:
+  en: bcfde522d242f967
+  zh: ac38cab91475340a
+/deepseek-ai-dsh-client-ui-forge/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 2f8a621b991260a1
+/deepseek-ai-dsh-client-ui-forge/use-this-package:
+  en: 20ed8442714129a5
+  zh: 61016445eedd0a88
+/deepseek-ai-dsh-client-ui-forge/understand-the-implementation:
+  en: 63a40dd0f70939e4
+  zh: 49964616a4778a80
+/deepseek-ai-dsh-client-ui-forge/further-exploration:
+  en: f0e07b554406766c
+  zh: cf4ed8507ccf255a
+/deepseek-ai-dsh-client-ui-forge/model-experience:
+  en: e16b7f432e6f2578
+  zh: 072312b2a12378b0
+/deepseek-ai-dsh-client-ui-forge/model-experience/kv-cache-effect:
+  en: 9c8cb9380515e753
+  zh: 8f5438c438dea62e
+/deepseek-ai-dsh-client-ui-forge/known-limitations-and-deferred-work:
+  en: d3efc68b438ad5cc
+  zh: a826772c42145421
+/deepseek-ai-dsh-client-ui-forge/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

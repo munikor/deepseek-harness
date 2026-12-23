@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/worktree/tool/README.md
+/:
+  en: be8ddda9a016791f
+  zh: 0bad4fc0c3ce0988
+/deepseek-ai-dsh-tool-worktree:
+  en: 9416f316c434503e
+  zh: 0ab724fabd471123
+/deepseek-ai-dsh-tool-worktree/summary:
+  en: ad053750132f42c3
+  zh: 14e72801140ff7ac
+/deepseek-ai-dsh-tool-worktree/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 2f8a621b991260a1
+/deepseek-ai-dsh-tool-worktree/use-this-package:
+  en: 1e8daa0c972648ef
+  zh: f13e492059baf7a3
+/deepseek-ai-dsh-tool-worktree/understand-the-implementation:
+  en: 01d5f02b2b840cf0
+  zh: db3c4f57ce636b34
+/deepseek-ai-dsh-tool-worktree/further-exploration:
+  en: 489b05883995f702
+  zh: ef0098e39dd52fd5
+/deepseek-ai-dsh-tool-worktree/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-tool-worktree/model-experience/worktree-tools:
+  en: 079a9a4d389cc1e4
+  zh: c61df4be4bc259e5
+/deepseek-ai-dsh-tool-worktree/model-experience/worktree-tools/what-the-model-sees:
+  en: a93746dd90abe4b6
+  zh: 77a218bd6f9eec1b
+/deepseek-ai-dsh-tool-worktree/model-experience/worktree-tools/token-effect:
+  en: 6c3f73ba01233a36
+  zh: d64d87a425db4fbd
+/deepseek-ai-dsh-tool-worktree/model-experience/worktree-tools/kv-cache-effect:
+  en: 365f8ccedfa61bbb
+  zh: aa328044ba2528b8
+/deepseek-ai-dsh-tool-worktree/known-limitations-and-deferred-work:
+  en: fd33519eb1f63958
+  zh: e9908d71efae5b1a
+/deepseek-ai-dsh-tool-worktree/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

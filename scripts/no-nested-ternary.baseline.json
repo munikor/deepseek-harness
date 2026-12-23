@@ -1783,13 +1783,13 @@
   "packages/experimental/client-ui-cot-translation/src/client/TranslationBody.tsx": {
     "f8df426173270d7b8a8cf41cfd4c5403d4824c013b44a688fdb7641253790670": 1
   },
-  "packages/experimental/client-ui-forge/src/client/BaseMenu.tsx": {
+  "packages/client/ui-forge/src/client/BaseMenu.tsx": {
     "3fd36d770920ce928e64320ee0d5d237a9e27161dcebc5adff07c6830aa55f09": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ChangedFiles.tsx": {
+  "packages/client/ui-forge/src/client/ChangedFiles.tsx": {
     "d4b009bdeaacaf2b2599e3047a358bb18bdfb67ee160698b71b64ef8ce2c9149": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ChangeRequestCard.tsx": {
+  "packages/client/ui-forge/src/client/ChangeRequestCard.tsx": {
     "51daf42ea0781024edf38333cf738bac6b6bf5ebe47a52ae7b8b0d04080064c1": 1,
     "612978ac93dc4c79cde3450d4f67749fcd6d13124fdc0a0d8d35c22182b81898": 1,
     "7ca130e2635a273afa5d28999d1776113df44d70c3f95c2663d2169a88a26e0c": 1,
@@ -1798,11 +1798,11 @@
     "df95ba07be30778d0deca83c12ca9a7f9ae3eeb3f427a581cb5ddfc981c4bd5b": 1,
     "fc237db0ee1e746876546483696c5d9e6e07a2a5b3f537e32cd1447a23b6a33e": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ChangeRequestOverview.tsx": {
+  "packages/client/ui-forge/src/client/ChangeRequestOverview.tsx": {
     "444ec59e1894acf3ea4485301b841b6ef6546191911e6cbd3c06cb6097a202c7": 1,
     "e4eb72b6b1f10b63e3ccb07d6204c7f90948c86f4394450e8608f6bfbe048fd7": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ChangesTab.tsx": {
+  "packages/client/ui-forge/src/client/ChangesTab.tsx": {
     "2612ff3d5bfbfa6c6e399b84cef936db71fd5764bc05d796f94cd34746f72ea6": 1,
     "372f2f7e2a2eac9a41b6eed360011c083ff54d6e973efa1c77bf6fd609b767e3": 2,
     "71cb9e1b995eabecc21805696e950dda867ed16554078114c02317475fd2e608": 1,
@@ -1815,128 +1815,128 @@
     "f6cf038014b34df5102946eb3b83066baf11b57a4ff64362b45d68f9a1b57d04": 1,
     "fef87e42d1493676b146b3df792605f0f73cbb0605ba0a3cc709639304849b70": 1
   },
-  "packages/experimental/client-ui-forge/src/client/diff-rows.ts": {
+  "packages/client/ui-forge/src/client/diff-rows.ts": {
     "6e68430dda1ac6824df623f4862b0f5e00535b9ba6b3706056be4eece1088313": 1,
     "95d3aaa5743284516a2a0ece2ec5bbee64ce5b5896dbfb39ebd53d3588064245": 1
   },
-  "packages/experimental/client-ui-forge/src/client/DiffFile.tsx": {
+  "packages/client/ui-forge/src/client/DiffFile.tsx": {
     "13439b7438933ee71c1ea4911e9d1d2057a5c892e10baa43727451179ad95c86": 1,
     "a6112f0a7da897d59ec052fe323a2db29e0fdd958a3ade15ea8e62e1e91c45aa": 1,
     "ea1b0d67be80bddf9ff9a01ef4c394c1f73937ba9c2cff765eae9a5bd8b739a7": 1
   },
-  "packages/experimental/client-ui-forge/src/client/file-tree.ts": {
+  "packages/client/ui-forge/src/client/file-tree.ts": {
     "c4971aa10b6e46198b07a78e8bf30418a12361173f3ceca1722dc2028cd10816": 1
   },
-  "packages/experimental/client-ui-forge/src/client/FileTreePane.tsx": {
+  "packages/client/ui-forge/src/client/FileTreePane.tsx": {
     "02ebb1d872a3dca5aae3bfffe0172381464091e180be43a32e6fd91010df1b3d": 1,
     "64c4c81245b614e28854ec82b3717a3fb9d8c5587aa67adc2dc9b2c4f363961b": 1
   },
-  "packages/experimental/client-ui-forge/src/client/glyphs.tsx": {
+  "packages/client/ui-forge/src/client/glyphs.tsx": {
     "5e2bcf163c8929d7252caea46ff3ed1e2ab8caf71275b5a9cd927216728c6b0c": 1,
     "f994838061639f01de121b0b226951dff34f90aa439cbc6e28044f4b2beb3adb": 1
   },
-  "packages/experimental/client-ui-forge/src/client/host-viewed.ts": {
+  "packages/client/ui-forge/src/client/host-viewed.ts": {
     "28b43a1cafb05c192df714885d496cba53bfd3cf94df6ac66395a72daa26c21d": 1
   },
-  "packages/experimental/client-ui-forge/src/client/lens-filter.ts": {
+  "packages/client/ui-forge/src/client/lens-filter.ts": {
     "5ca48717ce943cefefd993c74b637e72ee43e4ac8a401fd862223375ae984ec1": 1,
     "67881849554501bba51ac78c068e945244007b9a11ca631e9f1df74a2d38fdfd": 1
   },
-  "packages/experimental/client-ui-forge/src/client/local-writes.ts": {
+  "packages/client/ui-forge/src/client/local-writes.ts": {
     "456b331d5efa0b7e8e586cd119a2d2347f0652fe4cd08bb1d829713ca07510ad": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review-page/ReviewActivity.tsx": {
+  "packages/client/ui-forge/src/client/review-page/ReviewActivity.tsx": {
     "8ebd317e1f69b9d014eb76aaf294d3cf3850748e5ac00324c4f8e9c3928ba1fa": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review-page/ReviewChat.tsx": {
+  "packages/client/ui-forge/src/client/review-page/ReviewChat.tsx": {
     "fc237db0ee1e746876546483696c5d9e6e07a2a5b3f537e32cd1447a23b6a33e": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review-page/ReviewDetail.tsx": {
+  "packages/client/ui-forge/src/client/review-page/ReviewDetail.tsx": {
     "401fa81082a91aa1a5af2e2c27edc5943a6d39aef466b5254c58a22e33958bcf": 1,
     "80640fd315ea042cb6bb0605c7df0669b0fc36503d160092ebc67bf5f1ec610d": 1,
     "ee19f6fd104b9c88be3ca7dc213e21e61980ae7aa33c34931442798e8c6239ce": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review-page/ReviewList.tsx": {
+  "packages/client/ui-forge/src/client/review-page/ReviewList.tsx": {
     "c50ad72e56d9490dfacc96ee6aadee67e5e33def860f21010cb16c7a7e3bce70": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review-threads.ts": {
+  "packages/client/ui-forge/src/client/review-threads.ts": {
     "2afadac791a230b9f51af4d655ab193a07cb0c3bee6bbb2dea5cee0de212353c": 1,
     "fdbac997e9ff557bbc67cddf8b18ac95814e42ca0d75e964dfba8b1ab4397b26": 1
   },
-  "packages/experimental/client-ui-forge/src/client/review.ts": {
+  "packages/client/ui-forge/src/client/review.ts": {
     "41a6373d45fdd48d2d7d8d99a01a5ed3501bf3f0324759d72b391c5e9aff157e": 1,
     "926e1275c661a8765e883560a98b08c526173754ed348c51066f99e7eac6712f": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ReviewComposer.tsx": {
+  "packages/client/ui-forge/src/client/ReviewComposer.tsx": {
     "fb920473936487452cb61fdb9c850436f7f422740e939767a6dee1cb9d610639": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ReviewThread.tsx": {
+  "packages/client/ui-forge/src/client/ReviewThread.tsx": {
     "a8383d7849abb6d8a105a105f5635087afaa27799fe8e2b62f60ccde0972523f": 1,
     "c4a8fd75bc6dca9ee886f46e10f658da1c6da8e8b7d504bd71082d5a732e6506": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ReviewThreads.tsx": {
+  "packages/client/ui-forge/src/client/ReviewThreads.tsx": {
     "23f4ea6dce80bc945bce15324f30c31d78872ee5becb617fe3f92637bb30485f": 1,
     "cdc16b484d8e704c1a30d7463767dc7cf9b6f7913cce1a50d41c6e80281f2fdd": 1
   },
-  "packages/experimental/client-ui-forge/src/client/SubmitReview.tsx": {
+  "packages/client/ui-forge/src/client/SubmitReview.tsx": {
     "1b8d65c05186cf3e90a272d08161cc4139b18abdeeeed54d387843d68b8c3c90": 1,
     "372f2f7e2a2eac9a41b6eed360011c083ff54d6e973efa1c77bf6fd609b767e3": 1,
     "e30b5a4128cbde22d6115bd24fdb58c003b22c95a4a2d230f0d00e53f2bf92ee": 1
   },
-  "packages/experimental/client-ui-forge/src/client/ThreadList.tsx": {
+  "packages/client/ui-forge/src/client/ThreadList.tsx": {
     "5082193a7a63a802c9582fd21d56621abe0ff7388000fca72f5bbfa35f16b393": 1
   },
-  "packages/experimental/client-ui-forge/src/client/viewed-files.ts": {
+  "packages/client/ui-forge/src/client/viewed-files.ts": {
     "1164fc8a4c7eb50b20db35275fd66d5b102b9013e503ac2f5e283f1f03321449": 1
   },
-  "packages/experimental/client-ui-forge/src/client/worktree-settings-form.ts": {
+  "packages/client/ui-forge/src/client/worktree-settings-form.ts": {
     "d0444fe41fc2a6ac45f6a0c920f20a8ddf08770f9ffb92e89f5b3ea32e86f13b": 1
   },
-  "packages/experimental/client-ui-forge/src/client/WorktreeNameDialog.tsx": {
+  "packages/client/ui-forge/src/client/WorktreeNameDialog.tsx": {
     "afda96c622b952b0333ded2406edab3ef9dcb0fdcdffc11277c9c9581c4adadf": 1
   },
-  "packages/experimental/client-ui-forge/src/client/WorktreeProgress.tsx": {
+  "packages/client/ui-forge/src/client/WorktreeProgress.tsx": {
     "06f4966a7319b1f3ba120f439e67217118cc8f02940b07679139c98d616a2a99": 1,
     "971dde49aa5bcd720911e0571317e6ff1c39163f3d2db675007d5556eddf7c13": 1
   },
-  "packages/experimental/client-ui-forge/src/client/WorktreeToggle.tsx": {
+  "packages/client/ui-forge/src/client/WorktreeToggle.tsx": {
     "1b894f71bb5d7552bc68d62aba4118cf0e00dcbe3ad2cca7e279546481396e6f": 1
   },
-  "packages/experimental/client-ui-forge/src/diff.ts": {
+  "packages/client/ui-forge/src/diff.ts": {
     "828c6df84c035b82a303b3690b5f8396bfd2939572d0b787061036419912b845": 1,
     "88e5dc9e1f55e720c0b5d1ba8120b55358c0d9b010a35d8ef83088538a4e1be2": 1
   },
-  "packages/experimental/client-ui-forge/src/index.ts": {
+  "packages/client/ui-forge/src/index.ts": {
     "235c928f3ea4f98903e2ae424ece4e76017a52d8087aa5c4b8bbc37f1296eae6": 1,
     "612978ac93dc4c79cde3450d4f67749fcd6d13124fdc0a0d8d35c22182b81898": 1,
     "75df2cf48cf28fecba132558b31b363a8704bbbdacb250505952cef49cf6c9c7": 1,
     "b107a064929fa589dcb5d34c525fb082d4c58086562eff307441a93350724310": 1
   },
-  "packages/experimental/client-ui-forge/src/local-diff.ts": {
+  "packages/client/ui-forge/src/local-diff.ts": {
     "0c6c9ad02130954442ca977ba9c7c98ab71dc0f90d59486d39b1425ab6a2df3d": 1,
     "fc4a7b281280e4bc20e7935be5bcb6743b35cbaf01a42a7a1e78a9b8c8c8b9cb": 1
   },
-  "packages/experimental/client-ui-forge/src/parse.ts": {
+  "packages/client/ui-forge/src/parse.ts": {
     "be88f3b59581e1e94a030c93157b37560498332eb9c54b54d3c1b6c47203dd4a": 1,
     "c6d8c0afce84f729cb8f8bc1a6ce706f4fb170f9692bb7ed67fdd1ddbfcb15da": 1
   },
-  "packages/experimental/client-ui-forge/src/worktree.ts": {
+  "packages/client/ui-forge/src/worktree.ts": {
     "83fbad19bb7e6277a1559d933e6ce4b9ad5682055e34050a547a70ff70f8a900": 1
   },
-  "packages/experimental/client-ui-forge/tests/changes-tab.client.spec.tsx": {
+  "packages/client/ui-forge/tests/changes-tab.client.spec.tsx": {
     "1fe0aad7afa77075ef8120c9a47b20eb5c3bb16cb75fa13127ec5a4388c8c866": 1,
     "c4f0fd23f9816042aae9e95abf3d976bd726e3688f2b151fbbeb0e0240de49f2": 1,
     "e560178242ab0fa3e615d4ae550cee06d9256c9cb94359db878cbb4a40a25d84": 1
   },
-  "packages/experimental/client-ui-forge/tests/diff-rows.client.spec.ts": {
+  "packages/client/ui-forge/tests/diff-rows.client.spec.ts": {
     "a38be68b62acc8bd06497360af488b3c6e74f00c3514127ea5c669b41c0d9afe": 1
   },
-  "packages/experimental/client-ui-forge/tests/review-controls.client.spec.tsx": {
+  "packages/client/ui-forge/tests/review-controls.client.spec.tsx": {
     "6ec494a610061ce8ffd1ce67a99c8f0e712e156d5274816e715d9e4dd4de7788": 1,
     "e100dc18dda8a37ff949c8ecb59a3e1567c5d4a4e4fb8efb9b2b445806ce3e39": 1,
     "f25138a965a367172a63d489a021ea6aa05062e3c1ae0cf59df901c28f59fda3": 1
   },
-  "packages/experimental/client-ui-forge/tests/review.client.spec.tsx": {
+  "packages/client/ui-forge/tests/review.client.spec.tsx": {
     "3681951279fa912a84356ae4a5992e08f17295dc05b35e5c22fcfaf1689be72e": 1
   },
   "packages/experimental/client-ui-office-frame-forwarding/src/client/DocumentSurface.tsx": {
@@ -2030,7 +2030,7 @@
   "packages/experimental/client-ui-voice-input/tests/preparation.client.spec.tsx": {
     "a8383d7849abb6d8a105a105f5635087afaa27799fe8e2b62f60ccde0972523f": 1
   },
-  "packages/experimental/forge-github/src/graphql.ts": {
+  "packages/forge/github/src/graphql.ts": {
     "5d7d8ccb73ffa9951883182bb66e3565e579bba2a7e4c3feaf6c6ca757e43f33": 1,
     "612978ac93dc4c79cde3450d4f67749fcd6d13124fdc0a0d8d35c22182b81898": 1,
     "99699e34fb5f2f78dc1ffd1a44b2126e349df642ec36b9ca82ea438f401a0741": 1,
@@ -2038,36 +2038,36 @@
     "e486aae257a62ad44bf26b95555e32ddef88fbb673d2b085bef9c9362ccf106f": 1,
     "eb5fb7b70bb901c915c5c0ebe4bdcc997e72b7e14634809d55162177ae85130e": 1
   },
-  "packages/experimental/forge-github/src/provider.ts": {
+  "packages/forge/github/src/provider.ts": {
     "b71a331d99d98740719aae1cd2b6683352cc6236b505641727be356341fd537c": 1
   },
-  "packages/experimental/forge-github/src/threads.ts": {
+  "packages/forge/github/src/threads.ts": {
     "409b6a5c8de46a620210628fd8f0e6a8dd548309c51ba551935f8896ec132f36": 1,
     "7ade03115ad2889dab8226cd43069f5a6ad69091bb7c97dc691e750ad2131e29": 1,
     "dedcef45077c9b675d65a9e100107badc8bfce64d489b1b78732d76ba7e84cc3": 1
   },
-  "packages/experimental/forge-github/src/viewer.ts": {
+  "packages/forge/github/src/viewer.ts": {
     "7ab91acdd967b19dd9acedc6415b330124ce06e8aa3baaaa1a4ee712ef0563b9": 1
   },
-  "packages/experimental/forge-github/tests/provider.spec.ts": {
+  "packages/forge/github/tests/provider.spec.ts": {
     "350821decc530fc9df5d707e5493055d026282ebd6e21ba3f524611a7787dca4": 1,
     "794118c6addae4a3ed3c6f33234a1e3e2d6bc9d3578e6a73d2fa9988f2ba526a": 1
   },
-  "packages/experimental/forge-gitlab/src/api.ts": {
+  "packages/forge/gitlab/src/api.ts": {
     "13986070eea10abe6436b2a20f32676cf7125e9de66da3a0b8c60a8b2922ba78": 1,
     "61619a838773b2451ddf42a229481863dd1784e882a457195ecd99f7db99e6b5": 1,
     "cd193b6d10e1012efe7253b9741ec958ce749fd6bb13883ff32d0dd478585e54": 1
   },
-  "packages/experimental/forge-gitlab/src/diff.ts": {
+  "packages/forge/gitlab/src/diff.ts": {
     "76b1ae71385a799fec32596431c5f00a9c0f319bfbe89268502c02d0f6419384": 1
   },
-  "packages/experimental/forge-gitlab/src/provider.ts": {
+  "packages/forge/gitlab/src/provider.ts": {
     "e85b8263c0e8b08d9c393a7b402749e6106c38a9e27e4f2651db8d4ef03e4ff6": 1
   },
-  "packages/experimental/forge-gitlab/src/review.ts": {
+  "packages/forge/gitlab/src/review.ts": {
     "008735f88c3009d2b2998bfe9b71b93ea707639ad88920e2aedfdac0dd220533": 1
   },
-  "packages/experimental/forge-gitlab/src/status.ts": {
+  "packages/forge/gitlab/src/status.ts": {
     "612978ac93dc4c79cde3450d4f67749fcd6d13124fdc0a0d8d35c22182b81898": 1,
     "6bfc170069d82995c0cf2c62ea189d81c8959d39ab28c9ea6e7a366d2a19c618": 1,
     "7908d6df698a4f7b9b231dc23f60de8d2303e0759cbb7c4c6ea50effc49042fc": 1,
@@ -2075,29 +2075,29 @@
     "80a434b2655a0f6823ba4d6c1ffe15a659607dde451902f0109ce4c05241a1ec": 1,
     "f8df426173270d7b8a8cf41cfd4c5403d4824c013b44a688fdb7641253790670": 1
   },
-  "packages/experimental/forge-gitlab/tests/api.spec.ts": {
+  "packages/forge/gitlab/tests/api.spec.ts": {
     "ec5728e2f990f45cef97a64c2170dc364f1c80ebc6a714ec8a6dbb26a34bbf6a": 1
   },
-  "packages/experimental/forge-gitlab/tests/overview.spec.ts": {
+  "packages/forge/gitlab/tests/overview.spec.ts": {
     "7c9ec714bafd86fff811223e62301ecedb2bc2d0db56d5d228d9302e5878732b": 1
   },
-  "packages/experimental/forge-gitlab/tests/provider.spec.ts": {
+  "packages/forge/gitlab/tests/provider.spec.ts": {
     "4211b15c73283e34a58acae8017d874fad0b321829d0aec4060ce6f516e8d67b": 1,
     "42ea07950f4903a8e36757213fa3224dd09afc4b59d45186b81b16cd4175352d": 1,
     "62b43e0cc849be01418229003cf808ce2a5b8bf0a838be87332483ae455d5169": 1,
     "8988e7dcec10bd64c68185a5756906f44d05962eb67b1014c47c8eaf8aa8a01c": 1,
     "ac323f8f423cee8769acd6a0275c1fe15b73ce4d78b4402aa7c501572a778fed": 2
   },
-  "packages/experimental/forge-gitlab/tests/review.spec.ts": {
+  "packages/forge/gitlab/tests/review.spec.ts": {
     "d9d3be9055992f430b819186e8f554ca7f4c19aa4efadeffc5e6fd4f3dfce1f3": 1
   },
-  "packages/experimental/forge-gitlab/tests/writes.spec.ts": {
+  "packages/forge/gitlab/tests/writes.spec.ts": {
     "4cb53bf6064f9b3bbf1feb92a00e9203c45a1b5abb49188df8981c07a9e298a4": 1
   },
-  "packages/experimental/forge-session/src/commands.ts": {
+  "packages/forge/session/src/commands.ts": {
     "592721e6e652415452227d7456fc7a75edfbb8c0e2b7b4cb1cfce0425587a609": 1
   },
-  "packages/experimental/forge/src/index.ts": {
+  "packages/forge/registry/src/index.ts": {
     "02ed44196808b194ebfaba5387ef95eb75f5a5f0f536452ddb2bd60ac8377fef": 2
   },
   "packages/experimental/hooks-claude-code/src/config.ts": {

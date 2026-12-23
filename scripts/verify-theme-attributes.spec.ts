@@ -28,7 +28,7 @@ describe('verify-theme-attributes', () => {
     const experimental = new Set(['forge'])
     expect(isScannedSource('packages/client/ui-workspace/src/client/rows/Rows.module.css', experimental)).toBe(true)
     expect(isScannedSource('packages/client/ui-workspace/src/client/rows/Rows.tsx', experimental)).toBe(true)
-    expect(isScannedSource('packages/experimental/forge/src/client/a.ts', experimental)).toBe(true)
+    expect(isScannedSource('packages/forge/registry/src/client/a.ts', experimental)).toBe(true)
     expect(isScannedSource('packages/experimental/headless/src/a.ts', experimental)).toBe(false)
     expect(isScannedSource('packages/client/ui-workspace/tests/rows.client.spec.tsx', experimental)).toBe(false)
     expect(isScannedSource('packages/client/ui-workspace/README.md', experimental)).toBe(false)

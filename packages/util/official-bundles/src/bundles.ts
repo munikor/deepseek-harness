@@ -79,8 +79,6 @@ export const OPTIONAL_BUNDLES: readonly string[] = [
   '@deepseek-ai/dsh-experimental-inspector-profile',
   '@deepseek-ai/dsh-experimental-liveshare',
   '@deepseek-ai/dsh-experimental-plugin-market-bundle',
-  '@deepseek-ai/dsh-experimental-tool-worktree',
-  '@deepseek-ai/dsh-experimental-forge-bundle',
   '@deepseek-ai/dsh-session-auto-resume',
   '@deepseek-ai/dsh-client-ui-connectors',
   '@deepseek-ai/dsh-client-ui-exec-host',
@@ -105,4 +103,5 @@ export const CONNECTOR_BUNDLES: readonly string[] = [
   '@deepseek-ai/dsh-notion',
   '@deepseek-ai/dsh-tencent-docs',
   '@deepseek-ai/dsh-linear',
+  '@deepseek-ai/dsh-git',
 ]
